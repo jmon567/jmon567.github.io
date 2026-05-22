@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | John Miller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">JOHN_MILLER</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            
+            <li class="separator">|</li>
+            <li><a href="https://github.com/jmon567" target="_blank" class="social-link">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/john-miller-b0ab622a4" target="_blank" class="social-link">LinkedIn</a></li>
+            <li><a href="https://profile.indeed.com/p/jackm-qnvkjvd" target="_blank" class="social-link">Indeed</a></li>
+        </ul>
+    </nav>
+
+    <main class="container fade-in">
+        <div class="grid">
+            <div class="contact-text">
+                <h1>Let's Connect</h1>
+                <p>Whether you need a robust software architecture solution or a consultation on IT infrastructure, I am ready to help.</p>
+                <img src="images/casual.jpeg" alt="John Miller Casual" class="profile-pic mt-2">
+            </div>
+
+            <form action="https://api.web3forms.com/submit" method="POST" class="card">
+                <input type="hidden" name="access_key" value="bc136383-dbed-408f-b7d0-621f6d1347c1">
+                
+                <label for="name">Name</label>
+                <input type="text" id="name" name="Sender_Name" required placeholder="John Doe">
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="Sender_Email" required placeholder="johndoe@example.com">
+                
+                <label for="message">Message</label>
+                <textarea id="message" name="Project_Details" rows="6" required placeholder="How can I help you?"></textarea>
+                
+                <input type="checkbox" name="botcheck" style="display: none;">
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
